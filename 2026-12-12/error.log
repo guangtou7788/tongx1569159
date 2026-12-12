@@ -1,0 +1,2 @@
+2026-12-12 08:34:18,256 | WARNING | 请求失败: HTTPSConnectionPool(host='ebkapi.17u.cn', port=443): Read timed out. (read timeout=12)  attempt=1
+2026-12-12 08:37:28,923 | WARNING | 请求失败: 502 Server Error: Bad Gateway for url: https://ebkapi.17u.cn/hospital/supplier/office/list  attempt=1
