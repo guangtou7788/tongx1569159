@@ -2,9 +2,8 @@ name: 爬取同欣产品地址
 
 on:
   schedule:
-    # 北京时间凌晨 1 点 = UTC 时间前一天的 17 点。
-    # */2 表示每隔 2 天执行一次
-    - cron: '0 17 */2 * *' 
+    # 北京时间每天凌晨 1 点执行（UTC 17:00）
+    - cron: '0 17 * * *'
   workflow_dispatch:
 
 jobs:
